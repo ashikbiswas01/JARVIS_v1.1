@@ -1,0 +1,25 @@
+Ashik's Project — JARVIS AI Assistant
+=====================================
+Publisher : Ashik Biswas
+Type      : AI Assistant
+Version   : 1.1.0 (v1.1)
+
+কীভাবে চালাবেন
+--------------
+1. Ashiks_Project.exe তে DOUBLE-CLICK করুন
+2. Security warning এলে "Run" চাপুন
+3. Ashik's Project এর confirm window তে Yes চাপুন
+4. প্রথমবার setup চলবে (Python + packages)
+5. .env Notepad এ খুললে GROQ_API_KEY ও GEMINI_API_KEY বসান
+6. Save + Close → JARVIS start হবে
+
+পরের বার শুধু Ashiks_Project.exe চালালেই হবে।
+
+Security warning এ কেন "Unknown Publisher"?
+------------------------------------------
+Windows শুধুমাত্র paid digital certificate থাকলে Publisher নাম দেখায়।
+ব্যক্তিগত প্রজেক্টে সাধারণত certificate কেনা হয় না — তাই Unknown Publisher আসে।
+Name ও Type আমরা ঠিক করে দিয়েছি (Ashiks_Project / Application / AI Assistant)।
+
+Warning কমাতে:
+- Right-click → Properties → Unblock (যদি থাকে) → Apply

@@ -1,0 +1,38 @@
+================================================
+  JARVIS / FRIDAY — কীভাবে চালাবে (Windows)
+================================================
+
+ZIP Password: friday2026
+
+১) এই ফোল্ডারটাই (যেখানে main.py, run.bat আছে) খোলা রাখো।
+   বাইরের অন্য ফোল্ডার থেকে রান করবে না।
+
+২) প্রথমবার:
+   - setup.bat এ ডাবল-ক্লিক করো
+   - শেষ হলে run.bat চালাও
+
+৩) পরেরবার শুধু:
+   - run.bat  অথবা  Ashiks_Project.exe
+
+৪) .env ফাইল:
+   - .env.example কপি করে নাম দাও .env
+   - GROQ_API_KEY=... ভরে দাও (প্রয়োজন)
+
+৫) Live Conversation টেস্ট:
+   - Unlock → "start live" / "লাইভ শুরু"
+   - একটু কথা বলো
+   - "stop live" / "লাইভ বন্ধ"
+   - প্রোগ্রাম ক্র্যাশ না করে চলতে থাকবে
+
+৬) সমস্যা হলে:
+   - logs\jarvis.log দেখো
+   - setup.bat আবার চালাও
+   - Python 3.12 ইনস্টল আছে কিনা চেক করো
+
+Crash fix (0xC0000374 / 0xC0000005):
+  - Mic ownership gate
+  - RealtimeAudio safe stop (no terminate on every stop)
+  - Thread join + cooldown after Live stop
+
+Publisher: Ashik Biswas | v1.1 fixed build
+================================================

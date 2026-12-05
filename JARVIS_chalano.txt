@@ -1,0 +1,46 @@
+Ashik's Project — JARVIS AI Assistant
+=====================================
+Name      : Ashik's Project
+Publisher : Ashik Biswas
+Type      : AI Assistant
+Version   : 1.1.0 (v1.1)
+
+কীভাবে চালাবেন
+--------------
+1. Ashiks_Project.exe তে DOUBLE-CLICK করুন
+2. Windows Security Warning এলে "Run" চাপুন
+3. "Ashik's Project" confirm window তে Yes চাপুন
+4. প্রথমবার auto setup চলবে (Python + package install)
+5. Configuration wizard খুলবে:
+   REQUIRED:
+     - Assistant name (unlock word)
+     - Groq API key
+   OPTIONAL (Enter চাপলে skip):
+     - Gemini API key
+     - Tavily API key (web search)
+     - Telegram bot token + chat ID
+     - Unlock PIN
+6. Locked থাকলে শুধু তোমার দেওয়া নাম বললে unlock হবে
+
+পরের বার শুধু Ashiks_Project.exe চালালেই হবে।
+নাম বদলাতে: .env ফাইলে ASSISTANT_NAME=নতুন_নাম লিখে restart।
+
+Security warning এ কেন Publisher "Unknown"?
+------------------------------------------
+Windows শুধু paid digital certificate থাকলে Publisher নাম দেখায়।
+ব্যক্তিগত প্রজেক্টে certificate সাধারণত কেনা হয় না।
+তাই Publisher = Unknown Publisher দেখায় — এটা স্বাভাবিক।
+
+যা ঠিক করা হয়েছে:
+- Name  → Ashiks_Project.exe / Ashik's Project
+- Type  → Application (AI Assistant branding)
+- সব window title ও message এ Ashik Biswas এর নাম
+
+Warning কমাতে (একবার):
+Right-click Ashiks_Project.exe → Properties → Unblock → Apply → OK
+
+v1.1 e ki ki thik hoyeche
+-------------------------
+- Ashiks_Project.exe double-click korle ager moto blank cmd na, ekhon real setup/run window khulbe
+- Folder shudhu 1 level: JARVIS_v1.1\ (jarvis-main\jarvis-main\... nested folder lagbe na)
+- Version: 1.1.0
